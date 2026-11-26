@@ -27,3 +27,10 @@ jobs:
         with:
           commit_message: 'chore: update contribution animation [skip ci]'
           file_pattern: "*-contribution-animation*.svg contribution-animation*.svg github-contribution-animation*.svg"
+
+
+  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-contribution-animation-dark.svg" />
+  <img alt="dewinovitasari12's Contribution Animation" src="github-contribution-animation.svg" />
+</picture>
